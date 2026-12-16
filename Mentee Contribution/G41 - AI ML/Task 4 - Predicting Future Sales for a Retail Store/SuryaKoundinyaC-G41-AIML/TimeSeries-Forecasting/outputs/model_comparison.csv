@@ -1,0 +1,7 @@
+Model,MAE,RMSE,MAPE (%)
+ARIMA,110.4,128.3,6.78
+Seasonal Naive (extra),131.6,146.3,8.17
+SARIMA (bonus),141.0,156.9,8.4
+Holt-Winters,140.2,165.4,9.09
+Moving Average (k=12),328.0,376.7,21.62
+Naive Forecasting,402.0,442.6,26.2

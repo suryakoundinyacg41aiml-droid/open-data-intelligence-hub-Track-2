@@ -1,0 +1,5 @@
+Model,MAE,RMSE,MAPE (%)
+Naive Forecasting,402.0,442.6,26.2
+Moving Average (k=12),328.0,376.7,21.62
+ARIMA,110.4,128.3,6.78
+Holt-Winters,140.2,165.4,9.09
